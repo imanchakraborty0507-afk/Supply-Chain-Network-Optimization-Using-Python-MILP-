@@ -1,0 +1,5 @@
+Scenario,Total_Demand_Units,Open_Warehouses,Production_Cost_INR,Fixed_Facility_Cost_INR,Inbound_Cost_INR,Outbound_Cost_INR,Total_Logistics_Cost_INR,Total_Network_Cost_INR,Cost_Per_Unit_INR,Avg_Lead_Time_Hours
+1. Baseline Optimal,32000,"WH_Delhi, WH_Nagpur, WH_Bengaluru",3739600.0,1060000,708500.0,569200.0,2337700.0,6077300.0,189.92,15.94
+2. Festive Surge (+25%),40000,"WH_Delhi, WH_Nagpur, WH_Bengaluru",4694500.0,1060000,877625.0,711500.0,2649125.0,7343625.0,183.59,15.94
+3. Nagpur Hub Outage,32000,"WH_Mumbai, WH_Delhi, WH_Bengaluru",3746000.0,1170000,610000.0,668000.0,2448000.0,6194000.0,193.56,18.88
+4. Fuel Shock (+30% Freight),32000,"WH_Delhi, WH_Nagpur, WH_Bengaluru",3739600.0,1060000,921050.0,739960.0,2721010.0,6460610.0,201.89,15.94

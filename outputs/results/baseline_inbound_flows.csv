@@ -1,0 +1,5 @@
+Plant,Warehouse,Units,Inbound_Cost_INR
+Plant_Pune,WH_Nagpur,5800.0,139200.0
+Plant_Ahmedabad,WH_Delhi,10500.0,283500.0
+Plant_Ahmedabad,WH_Nagpur,5500.0,143000.0
+Plant_Chennai,WH_Bengaluru,10200.0,142800.0

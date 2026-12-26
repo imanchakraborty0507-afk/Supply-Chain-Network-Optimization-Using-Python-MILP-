@@ -1,0 +1,7 @@
+Warehouse,Customer,Units,Outbound_Cost_INR,Transit_Hours
+WH_Delhi,Hub_Jaipur,5500.0,66000.0,10
+WH_Delhi,Hub_Lucknow,5000.0,80000.0,14
+WH_Nagpur,Hub_Kolkata,6500.0,182000.0,26
+WH_Nagpur,Hub_Indore,4800.0,72000.0,14
+WH_Bengaluru,Hub_Hyderabad,6000.0,102000.0,15
+WH_Bengaluru,Hub_Kochi,4200.0,67200.0,14
